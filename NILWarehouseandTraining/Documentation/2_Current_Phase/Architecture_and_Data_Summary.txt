@@ -1,0 +1,31 @@
+# Miner Trailblazers NIL Valuation Engine: Phase Summary
+**Generated:** April 2026
+
+## 1. The Starting Vision
+The project began with the goal of constructing a fully automated, predictive Machine Learning engine dedicated to uncovering "undervalued" NCAA Men's Basketball talent in the chaotic NIL (Name, Image, and Likeness) era. To do this, we sought to build an ELT (Extract, Load, Transform) data pipeline that fused disparate information—basic game stats, team success, public media attention, and historical NIL deal values—into a master SQLite "Warehouse" capable of feeding a predictive XGBoost evaluation model.
+
+## 2. Where We Ended Up (The Great Pivot)
+Our initial architecture relied on scraping massive amounts of daily box-score data from ESPN, and attempting to breach heavily gated recruiting databases like On3. These proved highly inefficient, slow, and prone to breaking.
+
+To drastically upgrade the pipeline's stability and speed, we entirely pivoted the ingestion architecture towards structured, bulk API databases. 
+We successfully deployed `ingestion_pipeline_CBBD.py` straight to the High-Performance Computing (HPC) cluster. By utilizing singular arrays instead of repetitive parsing, the code now flawlessly ingests the *entire* Division 1 college basketball population—clocking over 9,800 athletes and 19,000 statistical data points—into local memory almost instantaneously.
+
+## 3. Our Core Data Ecosystem
+Our finalized SQLite schema (`nil_warehouse.db`) is now fed by five distinct physical layers:
+1. **NIL Priors (Dryad & CalMatters):** Static datasets anchoring our financial baselines, serving as the "ground truth" target variables for ML training.
+2. **Advanced Analytics (CBBD):** The CollegeBasketballData API. Instead of raw points, this feeds ML-critical advanced scalars directly into the engine, primarily focusing on True Shooting Percentage, Usage Rates, and **PORPAG** (Points Over Replacement Player at Average Game).
+3. **Team Success Metrics (SportsRadar):** Fully parsed standing structures validating how team Win/Loss ratios mathematically drag an individual player's market cap.
+4. **Volume Trajectory (Wikipedia):** Measuring static organic public fan interest.
+5. **Sentiment Gravity (GDELT):** The Global Database of Events, Language, and Tone tracking daily news volume arrays to gauge media saturation surrounding each athlete.
+
+## 4. Current Concerns & Bottlenecks
+While the architectural framework is perfectly sound, we are monitoring a few statistical hurdles:
+* **Ground-Truth Scarcity:** Truly transparent, verifiable NIL financial deals are incredibly scarce in the private marketplace. By relying on CalMatters/Dryad, our ML engine will mathematically be trained on a highly concentrated, localized subset. 
+* **The Anonymization Problem:** The Dryad dataset obscures true player identities to protect privacy, assigning financial priors to a generic 'DRYAD_ANON' tag instead of string names. This means a substantial chunk of our target financial baseline cannot safely `JOIN` to our rigorous statistical attributes in `Fact_SeasonStats`. The upcoming ML model must either aggressively rely upon the smaller transparent CalMatters cohort or deduce heuristic algorithms to map Dryad's anonymous profiles (e.g. 'Power-5 Freshman') directly to statistical equivalents.
+* **Entity Resolution:** Merging 5 separate data sources means matching string names natively. While we utilized `rapidfuzz` scoring algorithms to pair "DJ Wagner" to "D.J. Wagner", minor discrepancies and duplicates across sources may still bleed into the training margins.
+* **API Constraints:** GDELT explicitly forces a prolonged throttle rate. A full D1 roster ingestion requires upward of 4 straight hours to compile. 
+
+## 5. What's Next?
+Now that the master `nil_warehouse.db` string has mathematically closed and the ELT architecture can run cleanly on out-of-bounds servers, we are transitioning away from Data Engineering and fully into Data Science. 
+
+The immediate next phase is executing `train_aggregated_valuation_model.py`. We will feed these new sophisticated CBBD subsets (like *PORPAG*) into our XGBoost Regressor to see if it significantly anchors the `R^2` evaluation. From there, we migrate to Phase 4: transitioning the engine to output predictive Classification matrices for Transfer Portal flight-risks based on these newly cemented value thresholds.

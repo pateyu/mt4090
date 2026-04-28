@@ -1,0 +1,26 @@
+# Miner Trailblazers: Project Status Report (Phase 3 Completed)
+
+## What We've Accomplished So Far
+We have successfully constructed the foundational data architecture for the NIL Valuation Engine, completing Phase 1 and preparing Phase 2 & 3. 
+
+1. **Automated Data Ingestion (`ingestion_pipeline.py`)**: 
+   - A fully functional Python pipeline mapping native REST APIs (ESPN JSON) rather than heavy HTML scraping. 
+   - It autonomously creates a local SQLite Database (`nil_warehouse.db`) mapped as an ELT Star Schema.
+   - We incorporated `RapidFuzz` for naming resolution and successfully built a `Fact_GameStats` parser tracking exact PTS/REB/AST.
+2. **Aggregated Valuation Target**: 
+   - We parsed the CalMatters financial dataset, merging its anonymized rows into a macro-school level repository (`Fact_TeamMarket`) to give our AI algorithm a financial anchor pool to learn from.
+3. **ML Baseline Prepped (`train_aggregated_valuation_model.py`)**: 
+   - We developed a baseline Gradient Boosting engine. Using SQL query `JOIN`s, it flattens the relational DB, dynamically feature-engineers a mathematically-sound "Share of Team Payout" proxy metric for players, and measures exact RMSE error against simply predicting the flat "average" NIL team payout.
+
+## Current Concerns / Issues
+🚨 **The Anonymization Problem:**
+The most significant blocker we face going into the core Machine Learning Phase is the quality of our Y-target Ground Truth Dataset.
+- **The Issue:** The CC0 Dryad dataset and CalMatters datasets provide excellent dollar/appraisal valuations, but they strip the player's name due to privacy concerns. 
+- **Why It Matters:** Without player names, we cannot map Zion Williamson's exact $1,000,000 deal to Zion Williamson. This forces us to aggregate calculations to the team level. 
+- **The Stopgap:** In the interim, we've engineered the target to predict a player's valuation based on their percentage share of the team's statistical output multiplied by the team's overall NIL cash pool.
+
+## Moving Forward
+1. **Target Prior Approach:** We have officially decided *against* scraping the On3 web page. For testing purposes right now, we will strictly use the aggregated CalMatters dataset. If we locate an "Opendorse Insights Report" PDF, we will parse that instead for higher accuracy.
+2. **CBBD Integration (Replacement for ESPN Daily Stats):** We are planning to deprecate the daily ESPN Boxscore scraper in favor of the CollegeBasketballData (CBBD) API, which offers true, season-long advanced analytics (Usage Rates, PER, etc.) and allows us to circumvent the 1-game daily limit of ESPN.
+3. **Deepening Feature Engineering:** Right now, the ML pipeline relies purely on Boxscore metrics. We plan to integrate GDELT news volume and Wikipedia daily sentiment natively into the `JOIN` arrays.
+4. **Pivoting to Breakouts & Transfer Portal**: Once the valuation engine is stable, we plan to alter the Target variable from USD to Binary Classification (0 or 1) using XGBClassifier to actively predict which undervalued players enter the transfer portal.

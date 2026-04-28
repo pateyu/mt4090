@@ -1,0 +1,12 @@
+# Ingestion Pipeline CBBD Changelog
+**Date:** Current Phase
+
+## Architecture Splits
+1. Copied `ingestion_pipeline.py` to `ingestion_pipeline_ESPN.py` to preserve the daily scoreboard scraper logic and schema.
+2. Created `ingestion_pipeline_CBBD.py` specifically structurally modified for CollegeBasketballData.com.
+
+## Modfications in CBBD Version
+1. **Schema Update:** Replaced `Fact_GameStats` with `Fact_SeasonStats`. Instead of capturing daily points/rebounds matrices, it now stores `true_shooting_pct`, `usage_rate`, `per` (Player Efficiency Rating), and `points_per_game`.
+2. **Endpoint Deprecation:** Completely deleted the `ingest_todays_games()` and `ingest_ncaa_scoreboard()` loops (ESPN dependent).
+3. **Endpoint Injection:** Added `ingest_cbbd_season_stats()`. This fires a single bulk payload call to `/players/seasonStats?year=2024` and automatically associates the athlete logic.
+4. **SportsRadar Completion:** Activated the `ingest_sportsradar_ncaamb()` method. It now dynamically loops through the NCAA structural hierarchy, hashes the Team Name, and injects `wins`, `losses`, and `win_pct` arrays into a brand new `Fact_TeamStandings` SQLite table!

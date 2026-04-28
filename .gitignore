@@ -1,0 +1,60 @@
+# ===========================
+# Python (uv / Virtualenv)
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+ENV/
+.uv/
+# uv.lock is usually kept, but we'll exclude if preferred
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# ===========================
+# Node / Frontend (Vite / Bun)
+# ===========================
+node_modules/
+.pnpm-store/
+.vite/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.bun/
+
+# ===========================
+# Database (SQLite)
+# ===========================
+*.db-shm
+*.db-wal
+# nil_warehouse.db is explicitly tracked in this project
+
+# ===========================
+# Environment / Secrets
+# ===========================
+.env
+.env.test
+.env.production
+.env.local
+
+# ===========================
+# IDE / OS
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+.history/

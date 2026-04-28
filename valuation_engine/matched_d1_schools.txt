@@ -1,0 +1,323 @@
+Abilene Christian
+Air Force
+Akron
+Alabama
+Alabama A&M
+Alcorn State
+American University
+Arizona State
+Arkansas
+Arkansas-Pine Bluff
+Auburn
+Austin Peay
+BYU
+Ball State
+Baylor
+Bellarmine
+Belmont
+Bethune-Cookman
+Binghamton
+Boise State
+Boston College
+Boston University
+Bowling Green
+Bradley
+Brown
+Bryant
+Bucknell
+Buffalo
+Butler
+Cal Poly
+Cal State Bakersfield
+Cal State Fullerton
+Cal State Northridge
+California
+California Baptist
+Campbell
+Canisius
+Central Arkansas
+Central Connecticut
+Central Michigan
+Charleston
+Charleston Southern
+Charlotte
+Chattanooga
+Chicago State
+Cincinnati
+Clemson
+Cleveland State
+Coastal Carolina
+Colgate
+Colorado
+Columbia
+Coppin State
+Cornell
+Creighton
+Dartmouth
+Davidson
+Dayton
+DePaul
+Delaware
+Denver
+Detroit Mercy
+Drake
+Drexel
+Duke
+Duquesne
+East Carolina
+East Tennessee State
+East Texas A&M
+Eastern Illinois
+Eastern Kentucky
+Eastern Michigan
+Eastern Washington
+Elon
+Evansville
+Fairfield
+Fairleigh Dickinson
+Florida
+Florida A&M
+Florida Atlantic
+Florida Gulf Coast
+Florida International
+Fordham
+Fresno State
+Furman
+Gardner-Webb
+George Mason
+George Washington
+Georgetown
+Georgia
+Georgia Southern
+Georgia Tech
+Gonzaga
+Grambling
+Grand Canyon
+Green Bay
+Hampton
+Harvard
+High Point
+Hofstra
+Holy Cross
+Houston
+Houston Christian
+Howard
+Idaho State
+Illinois
+Incarnate Word
+Indiana
+Iona
+Iowa
+Jackson State
+Jacksonville
+James Madison
+Kansas
+Kansas City
+Kennesaw State
+Kent State
+Kentucky
+LSU
+La Salle
+Lafayette
+Lamar
+Le Moyne
+Lehigh
+Liberty
+Lindenwood
+Lipscomb
+Little Rock
+Long Beach State
+Long Island University
+Longwood
+Louisiana
+Louisiana Tech
+Louisville
+Loyola Chicago
+Loyola Maryland
+Loyola Marymount
+Maine
+Manhattan
+Marist
+Marquette
+Marshall
+Maryland
+Maryland Eastern Shore
+McNeese
+Memphis
+Mercer
+Mercyhurst
+Merrimack
+Miami
+Michigan State
+Middle Tennessee
+Milwaukee
+Minnesota
+Mississippi State
+Mississippi Valley State
+Missouri State
+Monmouth
+Montana
+Morehead State
+Morgan State
+Mount St. Mary's
+Murray State
+NC State
+NJIT
+Navy
+Nebraska
+Nevada
+New Hampshire
+New Haven
+New Mexico
+New Orleans
+Niagara
+Nicholls
+Norfolk State
+North Alabama
+North Carolina
+North Carolina A&T
+North Carolina Central
+North Dakota
+North Florida
+North Texas
+Northeastern
+Northern Arizona
+Northern Colorado
+Northern Illinois
+Northern Iowa
+Northern Kentucky
+Northwestern State
+Notre Dame
+Oakland
+Ohio
+Oklahoma
+Oklahoma State
+Old Dominion
+Ole Miss
+Omaha
+Oral Roberts
+Oregon
+Penn State
+Pennsylvania
+Pepperdine
+Pittsburgh
+Portland
+Prairie View A&M
+Presbyterian
+Princeton
+Providence
+Purdue
+Purdue Fort Wayne
+Quinnipiac
+Radford
+Rhode Island
+Rice
+Richmond
+Rider
+Robert Morris
+Rutgers
+SMU
+Sacramento State
+Sacred Heart
+Saint Joseph's
+Saint Louis
+Saint Mary's
+Saint Peter's
+Sam Houston
+Samford
+San Diego State
+San Francisco
+San Francisco State
+San José State
+Santa Clara
+Seattle U
+Seton Hall
+Siena
+South Alabama
+South Carolina
+South Carolina Upstate
+South Dakota
+South Florida
+Southeast Missouri State
+Southern
+Southern Illinois
+Southern Indiana
+Southern Miss
+Southern Utah
+St. Bonaventure
+St. John's
+St. Thomas (TX)
+Stanford
+Stephen F. Austin
+Stetson
+Stonehill
+Stony Brook
+Syracuse
+TCU
+Tarleton State
+Temple
+Tennessee State
+Tennessee Tech
+Texas
+Texas A&M
+Texas A&M-Corpus Christi
+Texas Southern
+Texas Tech
+The Citadel
+Toledo
+Towson
+Troy
+Tulane
+Tulsa
+UAB
+UAlbany
+UC Davis
+UC Irvine
+UC Riverside
+UC San Diego
+UC Santa Barbara
+UCF
+UCLA
+UConn
+UIC
+UMBC
+UMass Lowell
+UNC Asheville
+UNLV
+USC
+UT Arlington
+UT Martin
+UT Rio Grande Valley
+UTEP
+UTSA
+Utah State
+Utah Tech
+Utah Valley
+VCU
+VMI
+Valparaiso
+Vanderbilt
+Vermont
+Villanova
+Virginia
+Virginia Tech
+Wagner
+Wake Forest
+Washington
+Weber State
+West Georgia
+West Virginia
+Western Carolina
+Western Illinois
+Western Kentucky
+Western Michigan
+Wichita State
+William & Mary
+Winthrop
+Wisconsin
+Wofford
+Wright State
+Wyoming
+Xavier
+Yale
+Youngstown State
